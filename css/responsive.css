@@ -1,0 +1,90 @@
+
+@media (max-width: 1024px) {
+    body {
+        grid-template-columns: 1fr;
+        grid-template-rows: var(--header-height) auto 1fr auto;
+        grid-template-areas:
+            "header"
+            "sidebar"
+            "main"
+            "footer";
+    }
+
+    .sidebar {
+        padding: var(--spacing-sm) var(--spacing-md);
+        overflow-x: auto;
+    }
+
+    .nav-list {
+        flex-direction: row;
+        gap: var(--spacing-sm);
+        padding: 0;
+    }
+
+    .nav-btn {
+        white-space: nowrap;
+        padding: var(--spacing-sm) var(--spacing-md);
+    }
+}
+
+/* ──────────────────────────────────────────────
+   SMALL TABLET — 768px and below
+   ────────────────────────────────────────────── */
+
+@media (max-width: 768px) {
+    .summary-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .monthly-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .search-filter {
+        flex-direction: column;
+    }
+
+    .search-input,
+    .filter-select {
+        flex: none;
+        width: 100%;
+    }
+
+    .main-content {
+        padding: var(--spacing-md);
+    }
+
+    .card-amount {
+        font-size: var(--font-size-2xl);
+    }
+}
+
+/* ──────────────────────────────────────────────
+   PHONE — 480px and below
+   ────────────────────────────────────────────── */
+
+@media (max-width: 480px) {
+    .app-header {
+        padding: 0 var(--spacing-md);
+    }
+
+    .header-brand h1 {
+        font-size: var(--font-size-base);
+    }
+
+    .transaction-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-sm);
+    }
+
+    .txn-amount {
+        margin: 0;
+    }
+
+    .app-footer {
+        flex-direction: column;
+        gap: var(--spacing-sm);
+        text-align: center;
+    }
+}
